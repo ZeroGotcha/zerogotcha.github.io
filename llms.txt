@@ -1,0 +1,22 @@
+# ZeroGotcha
+
+> Free browser tools for working with images and PDFs. Each tool is a self-contained HTML file you can save for offline use.
+
+Files are processed on your device. No account, subscription or payment is required. The website has no advertising or analytics. Donations are optional.
+
+## Tools
+
+- [ZeroGotcha](https://zerogotcha.github.io/): Tool directory, downloads and frequently asked questions.
+- [PDF tools](https://zerogotcha.github.io/pdf.html): Merge PDFs, split pages, rotate scans or convert JPG, PNG and WebP images to PDF. Work in your browser without uploading files, or download the free offline tool.
+- [Pixel](https://zerogotcha.github.io/pixel.html): Resize, crop, compress and convert JPEG, PNG and WebP images in batches. Compare quality and file sizes, then save one image or a ZIP. Free, with no uploads.
+- [Clean](https://zerogotcha.github.io/clean.html): Remove EXIF, GPS location and other metadata from JPEG, PNG and WebP photos. Check the cleaned copy in your browser. Free, with no uploads or account.
+
+## Guides
+
+- [Merge PDF files](https://zerogotcha.github.io/merge-pdf.html): Combine several PDFs into one file for free. Reorder pages, insert a cover sheet and check the result in your browser without uploading your documents.
+- [Split or extract PDF pages](https://zerogotcha.github.io/split-pdf.html): Split a PDF by page ranges or extract selected pages. Try a worked example with a three-page sample and save the results in a ZIP, all on your device.
+- [Compress a PDF](https://zerogotcha.github.io/compress-pdf.html): Compare PDF compression at 150 and 96 dpi with real file sizes. See when to keep Standard for searchable text and how to shrink a scan in your browser.
+- [Convert JPG to PDF](https://zerogotcha.github.io/jpg-to-pdf.html): Convert JPG, PNG or WebP images to PDF for free. Arrange several photos in order and choose A4 or a page that matches each image. No upload required.
+- [Resize images in bulk](https://zerogotcha.github.io/bulk-image-resizer.html): Resize many JPG, PNG or WebP photos at once. Choose a maximum size without stretching or enlarging small images, then download the whole batch as a ZIP.
+- [Compress images](https://zerogotcha.github.io/compress-images.html): Compress JPEG and WebP images for free, compare the preview and file sizes, and keep the original dimensions or reduce them. Process one image or a batch.
+- [Remove EXIF and GPS data](https://zerogotcha.github.io/remove-exif-data.html): Remove photo metadata before sharing. Check for EXIF and GPS information, replace revealing filenames and verify the cleaned copy without uploading your photo.
