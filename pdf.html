@@ -190,6 +190,19 @@ footer .brand{font-size:1.45rem;margin-right:auto}
 .supportLink .heart{width:17px;height:17px}
 .supportLink:hover .heart{fill:currentColor}
 
+/* ===== Usage disclaimer across the directory, guides and offline tools ===== */
+.useNote{font-size:.9rem;line-height:1.52;text-align:center;max-width:68rem;margin:18px auto 0;text-wrap:pretty}
+.useNote p{color:var(--sub);margin:0}
+.useNote p+p{margin-top:3px}
+#tools+.useNote,.guide .useNote{padding:18px 22px;border-radius:16px;background:var(--wash);margin-top:26px}
+#tools+.useNote+.learn{margin-top:52px}
+.guide .useNote{text-align:left}
+@media(max-width:710px){
+ .useNote{font-size:.875rem;max-width:54ch;text-align:left}
+ body:not(.guide) .privacy+.useNote{padding:0 6px}
+ #tools+.useNote,.guide .useNote{margin-top:18px;padding:16px}
+}
+
 /* ===== Standalone tool layout ===== */
 body{--accent:var(--blue);padding-bottom:30px}
 body.clean{--accent:var(--pink)}
@@ -536,6 +549,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
  </section>
  <p class="privacy"><svg class="ico lock" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>Your files stay on this device.</p>
+ <!-- ===== Usage disclaimer ===== -->
+ <aside class="useNote" aria-label="Usage disclaimer">
+  <p>Use PDF tools at your own risk. Keep the original and check every page. Exports can lose text, links, forms or digital signatures.</p>
+  <p>This notice does not limit your rights or remedies under the Australian Consumer Law or other applicable law.</p>
+ </aside>
  <!-- ===== Optional support, no external script or tracking pixel ===== -->
 <div class="supportRow"><a class="supportLink" href="https://ko-fi.com/zerogotcha" target="_blank" rel="noopener noreferrer" title="Support ZeroGotcha on Ko-fi · opens online in a new tab"><svg class="ico heart" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21S2 15 2 8.6C2 3.5 8 1 12 6c4 -5 10 -2.5 10 2.6C22 15 12 21 12 21Z"/></svg> Support on Ko-fi</a></div>
  <div class="credit"><button id="credits" class="link">Software licences</button></div>

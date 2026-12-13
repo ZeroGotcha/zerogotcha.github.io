@@ -169,6 +169,19 @@ footer .brand{font-size:1.45rem;margin-right:auto}
 .supportLink .heart{width:17px;height:17px}
 .supportLink:hover .heart{fill:currentColor}
 
+/* ===== Usage disclaimer across the directory, guides and offline tools ===== */
+.useNote{font-size:.9rem;line-height:1.52;text-align:center;max-width:68rem;margin:18px auto 0;text-wrap:pretty}
+.useNote p{color:var(--sub);margin:0}
+.useNote p+p{margin-top:3px}
+#tools+.useNote,.guide .useNote{padding:18px 22px;border-radius:16px;background:var(--wash);margin-top:26px}
+#tools+.useNote+.learn{margin-top:52px}
+.guide .useNote{text-align:left}
+@media(max-width:710px){
+ .useNote{font-size:.875rem;max-width:54ch;text-align:left}
+ body:not(.guide) .privacy+.useNote{padding:0 6px}
+ #tools+.useNote,.guide .useNote{margin-top:18px;padding:16px}
+}
+
 /* ===== Header and illustration ===== */
 nav{margin-right:8px}
 nav.row{gap:34px}
@@ -607,6 +620,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
   <div id="empty" hidden><h2>No tools found</h2><p>Try a different search or clear the filters.</p></div>
  </section>
+ <!-- ===== Usage disclaimer ===== -->
+ <aside class="useNote" aria-label="Usage disclaimer">
+  <p>Use these tools at your own risk. Keep your original files and check the results before sharing or relying on them.</p>
+  <p>This notice does not limit your rights or remedies under the Australian Consumer Law or other applicable law.</p>
+ </aside>
  <!-- ===== Task guides ===== -->
  <section class="learn" id="guides" aria-labelledby="guideTitle">
   <h2 id="guideTitle">How-to guides<span>.</span></h2>
