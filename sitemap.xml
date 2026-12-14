@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zerogotcha.github.io/</loc></url>
-  <url><loc>https://zerogotcha.github.io/pdf.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/pixel.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/clean.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/merge-pdf.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/split-pdf.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/compress-pdf.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/jpg-to-pdf.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/bulk-image-resizer.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/compress-images.html</loc></url>
-  <url><loc>https://zerogotcha.github.io/remove-exif-data.html</loc></url>
+  <url><loc>https://zerogotcha.com/</loc></url>
+  <url><loc>https://zerogotcha.com/pdf.html</loc></url>
+  <url><loc>https://zerogotcha.com/pixel.html</loc></url>
+  <url><loc>https://zerogotcha.com/clean.html</loc></url>
+  <url><loc>https://zerogotcha.com/merge-pdf.html</loc></url>
+  <url><loc>https://zerogotcha.com/split-pdf.html</loc></url>
+  <url><loc>https://zerogotcha.com/compress-pdf.html</loc></url>
+  <url><loc>https://zerogotcha.com/jpg-to-pdf.html</loc></url>
+  <url><loc>https://zerogotcha.com/bulk-image-resizer.html</loc></url>
+  <url><loc>https://zerogotcha.com/compress-images.html</loc></url>
+  <url><loc>https://zerogotcha.com/remove-exif-data.html</loc></url>
+  <url><loc>https://zerogotcha.com/resize-to-kb.html</loc></url>
 </urlset>

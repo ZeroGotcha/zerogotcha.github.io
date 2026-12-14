@@ -7,32 +7,32 @@
 <!-- ===== Public page identity and link previews ===== -->
 <title>ZeroGotcha – Free PDF and image tools that work offline</title>
 <meta name="description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
-<link rel="canonical" href="https://zerogotcha.github.io/">
+<link rel="canonical" href="https://zerogotcha.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:site_name" content="ZeroGotcha">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
-<meta property="og:url" content="https://zerogotcha.github.io/">
+<meta property="og:url" content="https://zerogotcha.com/">
 <meta property="og:title" content="ZeroGotcha – Free PDF and image tools that work offline">
 <meta property="og:description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
-<meta property="og:image" content="https://zerogotcha.github.io/share/index.png">
+<meta property="og:image" content="https://zerogotcha.com/share/index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZeroGotcha – Free PDF and image tools that work offline">
 <meta name="twitter:description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
-<meta name="twitter:image" content="https://zerogotcha.github.io/share/index.png">
+<meta name="twitter:image" content="https://zerogotcha.com/share/index.png">
 <meta name="twitter:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://zerogotcha.github.io/#publisher",
+      "@id": "https://zerogotcha.com/#publisher",
       "name": "ZeroGotcha",
-      "url": "https://zerogotcha.github.io/",
-      "logo": "https://zerogotcha.github.io/favicon.png",
+      "url": "https://zerogotcha.com/",
+      "logo": "https://zerogotcha.com/favicon.png",
       "sameAs": [
         "https://github.com/ZeroGotcha",
         "https://ko-fi.com/zerogotcha"
@@ -40,27 +40,27 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://zerogotcha.github.io/#website",
+      "@id": "https://zerogotcha.com/#website",
       "name": "ZeroGotcha",
-      "url": "https://zerogotcha.github.io/",
+      "url": "https://zerogotcha.com/",
       "inLanguage": "en-AU",
       "publisher": {
-        "@id": "https://zerogotcha.github.io/#publisher"
+        "@id": "https://zerogotcha.com/#publisher"
       }
     },
     {
       "@type": "CollectionPage",
-      "@id": "https://zerogotcha.github.io/#page",
+      "@id": "https://zerogotcha.com/#page",
       "name": "ZeroGotcha – Free PDF and image tools that work offline",
-      "url": "https://zerogotcha.github.io/",
+      "url": "https://zerogotcha.com/",
       "description": "Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.",
       "isPartOf": {
-        "@id": "https://zerogotcha.github.io/#website"
+        "@id": "https://zerogotcha.com/#website"
       },
       "inLanguage": "en-AU",
       "isAccessibleForFree": true,
       "publisher": {
-        "@id": "https://zerogotcha.github.io/#publisher"
+        "@id": "https://zerogotcha.com/#publisher"
       },
       "mainEntity": {
         "@type": "ItemList",
@@ -68,21 +68,27 @@
         "itemListElement": [
           {
             "@type": "ListItem",
-            "position": 1,
-            "name": "Pixel",
-            "url": "https://zerogotcha.github.io/pixel.html"
+            "name": "Resize to KB",
+            "url": "https://zerogotcha.com/resize-to-kb.html",
+            "position": 1
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Clean",
-            "url": "https://zerogotcha.github.io/clean.html"
+            "name": "Pixel",
+            "url": "https://zerogotcha.com/pixel.html"
           },
           {
             "@type": "ListItem",
             "position": 3,
+            "name": "Clean",
+            "url": "https://zerogotcha.com/clean.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "PDF tools",
-            "url": "https://zerogotcha.github.io/pdf.html"
+            "url": "https://zerogotcha.com/pdf.html"
           }
         ]
       }
@@ -420,6 +426,21 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
+/* ===== Four live tools, including the size-limited compressor ===== */
+[data-id=resize-to-kb] .art{background:#aaebd3}
+[data-theme=dark] [data-id=resize-to-kb] .art{background:#81bea5}
+[data-id=resize-to-kb] .tag.new{background:var(--lime);color:#151613}
+@media(min-width:1100px){
+ .cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+ .cardbody{padding:20px 18px 15px}
+ .cardbody h2{font-size:clamp(1.5rem,2.1vw,1.8rem)}
+ .cardbody .row.spread{gap:5px}
+ .cardbody p{font-size:1rem;margin-bottom:18px}
+ .cardbody .actions .btn{width:100%}
+ .art{height:158px}
+}
+@media(min-width:941px) and (max-width:1099px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:370px){.cardbody h2{font-size:1.55rem}}
 </style>
 </head>
 <body id="top">
@@ -529,6 +550,42 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
   <div class="results row" hidden><span id="result" aria-live="polite"></span><button class="link" id="reset">Clear filters</button></div>
   <div class="cards">
+   <article data-id="resize-to-kb" data-cat="images" data-featured="true" data-release="2026-12-14" data-keywords="resize to kb mb under target kilobytes limit image 50kb 100kb 200kb 500kb 1mb 2mb 50 100 200 500 1 upload form reduce shrink file photo convert size jpg jpeg webp png compress smaller quality picture editor batch bulk resizer compressor converter">
+    <button class="art" aria-label="Preview Resize to KB"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <!-- A tiny print press and a postcard -->
+ <g stroke="#191b16" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" fill="#fffef8">
+  <g transform="rotate(-5 150 80)">
+   <path fill="#191b16" d="M82 136h143q7 0 7 7v3q0 6-6 6H82q-6 0-6-6v-4q0-6 6-6Z"/>
+   <path fill="#baff36" d="M81 128h137q8 0 8 8v7H73v-7q0-8 8-8Z"/>
+   <path fill="#dddffc" d="M141 18h17v25h-17z"/>
+   <path d="M141 29l17-6m-17 14 17-6" stroke-width="2.7"/>
+   <rect x="106" y="10" width="87" height="11" rx="5.5" fill="#191b16"/>
+   <circle cx="108" cy="15.5" r="8.5" fill="#fe997c"/><circle cx="192" cy="15.5" r="8.5" fill="#fe997c"/>
+   <path fill="#191b16" d="M99 59h113v68H99z"/>
+   <rect x="94" y="56" width="112" height="72" rx="5"/>
+   <rect x="103" y="65" width="94" height="54" rx="2" fill="#afbaff" stroke-width="3"/>
+   <circle cx="171" cy="81" r="9" fill="#fff599" stroke-width="3"/>
+   <path d="M103 103l26-22 28 24 18-13 22 14v13h-94Z" fill="#baff36" stroke-width="3"/>
+   <path d="M117 91l12-10 13 11-10-1-4 5-4-5Z" stroke-width="2.6"/>
+   <path d="M157 105l6 5" stroke-width="3"/>
+   <rect x="85" y="46" width="140" height="17" rx="5" fill="#191b16"/>
+   <rect x="80" y="41" width="140" height="17" rx="5" fill="#baff36"/>
+   <path d="M91 49h19m8 0h3m74 87h17" stroke-width="2.8"/>
+  </g>
+  <path d="M54 73h15v15h12l-19 23-20-23h12ZM233 59h15v15h12l-19 23-20-23h12Z" fill="#fffef8" stroke-width="3.4"/>
+  <path d="M48 47q12 0 13-15 1 14 13 15-12 1-13 15-1-14-13-15Z" fill="#191b16" stroke-width="2.4"/>
+  <path d="M254 111q8 0 9-11 1 11 9 11-8 1-9 11-1-10-9-11Z" fill="#191b16" stroke-width="2.2"/>
+  <path fill="none" d="M57 126l-11 4m23-8-2-4m163-15 9 7m-10 5 4 6" stroke-width="3"/>
+ </g>
+</svg>
+<span><svg class="ico eye" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q10 -16 20 0 -10 16 -20 0Z"/><circle cx="12" cy="12" r="3"/></svg>Preview</span></button>
+    <div class="cardbody">
+     <div class="row spread"><h2><a href="resize-to-kb.html">Resize to KB</a></h2><span class="tag new">New</span></div>
+     <p>Shrink each photo below a file size limit in KB or MB.</p>
+     <div class="actions row"><a class="btn solid" aria-label="Launch Resize to KB" href="resize-to-kb.html">Launch tool</a><a class="btn outline" href="resize-to-kb.html" download="Resize-to-KB.html"><svg class="ico download" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5 -5 5 5 5 -5M3 15v4q0 2 2 2h14q2 0 2 -2v-4"/></svg>Download HTML</a></div>
+     <div class="row spread meta"><span>v1.0.0</span><button class="source"><svg class="ico code" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16"/></svg>Source code</button></div>
+    </div>
+   </article>
    <article data-id="pixel" data-cat="images" data-featured="true" data-release="2026-12-13" data-keywords="photo convert size jpg jpeg webp png compress smaller quality picture editor batch bulk resizer compressor converter">
     <button class="art" aria-label="Preview Pixel"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
  <g stroke="#171913" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" fill="#fffef8">
