@@ -8,6 +8,7 @@ Files are processed on your device. No account, subscription or payment is requi
 
 - [ZeroGotcha](https://zerogotcha.com/): Tool directory, downloads and frequently asked questions.
 - [PDF tools](https://zerogotcha.com/pdf.html): Merge PDFs, split pages, rotate scans or convert JPG, PNG and WebP images to PDF. Work in your browser without uploading files, or download the free offline tool.
+- [HEIC to JPG](https://zerogotcha.com/heic-to-jpg.html) — Convert HEIC and HEIF photos to JPG, PNG or WebP in your browser. Batch convert, preview and download offline. Free, no uploads or sign-up.
 - [QR generator](https://zerogotcha.com/qr-generator.html) — Make static QR codes for links, Wi-Fi, contacts and more. Add a logo, check readability and download PNG, SVG or PDF. Free, offline and no sign-up.
 - [Resize to KB](https://zerogotcha.com/resize-to-kb.html) — Compress JPG, PNG or WebP images below 50 KB, 100 KB, 200 KB, 500 KB or a custom KB or MB limit. Preview results and save the tool for offline use. No uploads.
 - [Pixel](https://zerogotcha.com/pixel.html): Resize, crop, compress and convert JPEG, PNG and WebP images in batches. Compare quality and file sizes, then save one image or a ZIP. Free, with no uploads.
