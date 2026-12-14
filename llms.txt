@@ -1,6 +1,6 @@
 # ZeroGotcha
 
-> Free browser tools for working with images and PDFs. Each tool is a self-contained HTML file you can save for offline use.
+> Free browser tools for working with QR codes, images and PDFs. Each tool is a self-contained HTML file you can save for offline use.
 
 Files are processed on your device. No account, subscription or payment is required. The website has no advertising or analytics. Donations are optional.
 
@@ -8,6 +8,7 @@ Files are processed on your device. No account, subscription or payment is requi
 
 - [ZeroGotcha](https://zerogotcha.com/): Tool directory, downloads and frequently asked questions.
 - [PDF tools](https://zerogotcha.com/pdf.html): Merge PDFs, split pages, rotate scans or convert JPG, PNG and WebP images to PDF. Work in your browser without uploading files, or download the free offline tool.
+- [QR generator](https://zerogotcha.com/qr-generator.html) — Make static QR codes for links, Wi-Fi, contacts and more. Add a logo, check readability and download PNG, SVG or PDF. Free, offline and no sign-up.
 - [Resize to KB](https://zerogotcha.com/resize-to-kb.html) — Compress JPG, PNG or WebP images below 50 KB, 100 KB, 200 KB, 500 KB or a custom KB or MB limit. Preview results and save the tool for offline use. No uploads.
 - [Pixel](https://zerogotcha.com/pixel.html): Resize, crop, compress and convert JPEG, PNG and WebP images in batches. Compare quality and file sizes, then save one image or a ZIP. Free, with no uploads.
 - [Clean](https://zerogotcha.com/clean.html): Remove EXIF, GPS location and other metadata from JPEG, PNG and WebP photos. Check the cleaned copy in your browser. Free, with no uploads or account.

@@ -5,23 +5,23 @@
 <meta name="google-site-verification" content="427dcKyMv93E93rf7eBOzOUZaARwo3yX11_GVO2zlmc" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- ===== Public page identity and link previews ===== -->
-<title>ZeroGotcha – Free PDF and image tools that work offline</title>
-<meta name="description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
+<title>ZeroGotcha – Free QR, PDF and image tools that work offline</title>
+<meta name="description" content="Create QR codes, merge PDFs, resize images or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
 <link rel="canonical" href="https://zerogotcha.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:site_name" content="ZeroGotcha">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
 <meta property="og:url" content="https://zerogotcha.com/">
-<meta property="og:title" content="ZeroGotcha – Free PDF and image tools that work offline">
-<meta property="og:description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
+<meta property="og:title" content="ZeroGotcha – Free QR, PDF and image tools that work offline">
+<meta property="og:description" content="Create QR codes, merge PDFs, resize images or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
 <meta property="og:image" content="https://zerogotcha.com/share/index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ZeroGotcha – Free PDF and image tools that work offline">
-<meta name="twitter:description" content="Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
+<meta name="twitter:title" content="ZeroGotcha – Free QR, PDF and image tools that work offline">
+<meta name="twitter:description" content="Create QR codes, merge PDFs, resize images or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.">
 <meta name="twitter:image" content="https://zerogotcha.com/share/index.png">
 <meta name="twitter:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <script type="application/ld+json">{
@@ -51,9 +51,9 @@
     {
       "@type": "CollectionPage",
       "@id": "https://zerogotcha.com/#page",
-      "name": "ZeroGotcha – Free PDF and image tools that work offline",
+      "name": "ZeroGotcha – Free QR, PDF and image tools that work offline",
       "url": "https://zerogotcha.com/",
-      "description": "Merge and split PDFs, resize images in bulk or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.",
+      "description": "Create QR codes, merge PDFs, resize images or remove photo metadata. Free tools that run in your browser with no uploads, ads or sign-up. Download for offline use.",
       "isPartOf": {
         "@id": "https://zerogotcha.com/#website"
       },
@@ -68,25 +68,31 @@
         "itemListElement": [
           {
             "@type": "ListItem",
-            "name": "Resize to KB",
-            "url": "https://zerogotcha.com/resize-to-kb.html",
+            "name": "QR generator",
+            "url": "https://zerogotcha.com/qr-generator.html",
             "position": 1
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "name": "Resize to KB",
+            "url": "https://zerogotcha.com/resize-to-kb.html",
+            "position": 2
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
             "name": "Pixel",
             "url": "https://zerogotcha.com/pixel.html"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Clean",
             "url": "https://zerogotcha.com/clean.html"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "PDF tools",
             "url": "https://zerogotcha.com/pdf.html"
           }
@@ -426,18 +432,21 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
-/* ===== Four live tools, including the size-limited compressor ===== */
+/* ===== QR tile and responsive tool directory ===== */
+[data-id=qr-generator] .art{background:#b7e9fb}
+[data-theme=dark] [data-id=qr-generator] .art{background:#88c7dc}
+[data-id=qr-generator] .tag.new{background:var(--lime);color:#151613}
 [data-id=resize-to-kb] .art{background:#aaebd3}
 [data-theme=dark] [data-id=resize-to-kb] .art{background:#81bea5}
 [data-id=resize-to-kb] .tag.new{background:var(--lime);color:#151613}
 @media(min-width:1100px){
- .cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
  .cardbody{padding:20px 18px 15px}
  .cardbody h2{font-size:clamp(1.5rem,2.1vw,1.8rem)}
  .cardbody .row.spread{gap:5px}
  .cardbody p{font-size:1rem;margin-bottom:18px}
- .cardbody .actions .btn{width:100%}
- .art{height:158px}
+ .cardbody .actions .btn{flex:1}
+ .art{height:178px}
 }
 @media(min-width:941px) and (max-width:1099px){.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:370px){.cardbody h2{font-size:1.55rem}}
@@ -530,7 +539,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  </section>
  <!-- ===== Filterable directory ===== -->
  <section id="tools" aria-label="Tools">
-  <h2 class="sr">Free PDF and image tools</h2>
+  <h2 class="sr">Free QR, PDF and image tools</h2>
   <div class="filters row spread">
    <div class="categories row" role="group" aria-label="Category">
     <button class="btn" data-cat="all" aria-pressed="true"><svg class="ico grid" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>All tools</button>
@@ -550,6 +559,30 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
   <div class="results row" hidden><span id="result" aria-live="polite"></span><button class="link" id="reset">Clear filters</button></div>
   <div class="cards">
+   <article data-id="qr-generator" data-cat="images" data-featured="true" data-release="2026-12-14" data-keywords="qr qrcode code generator maker create static links website url wifi wi-fi contact vcard email sms text logo batch bulk csv png svg pdf print qr codes free no expiry">
+    <button class="art" aria-label="Preview QR generator"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <!-- ===== Scanner frame and illustrated QR tile ===== -->
+ <g stroke="#191b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#191b16" d="M57 47Q58 62 72 63Q58 64 57 79Q56 64 42 63Q56 62 57 47ZM242 91Q242 102 253 103Q242 104 242 115Q241 104 230 103Q241 102 242 91Z" stroke-width="2"/>
+  <g transform="rotate(-8 150 80)">
+   <rect x="102" y="33" width="106" height="106" rx="13" fill="#191b16"/>
+   <rect x="96" y="27" width="106" height="106" rx="13" fill="#fffef9"/>
+   <path d="M110 41h29v29h-29zM159 41h29v29h-29zM110 90h29v29h-29z" fill="#baff36"/>
+   <path d="M121 52h7v7h-7zM170 52h7v7h-7zM121 101h7v7h-7z" fill="#191b16"/>
+   <path stroke-width="7" d="M150 44v6m0 12v14m0 14v11h11v15m-11 0h0m11-30h13v17h11m1-17v5m-12 24h10m-69-35h8m11 0h5" fill="none"/>
+   <path d="M80 35V20q0-8 8-8h16m90 0h16q8 0 8 8v15m0 90v15q0 8-8 8h-16m-90 0H88q-8 0-8-8v-15" fill="none" stroke-width="5"/>
+  </g>
+  <rect x="69" y="74" width="162" height="12" rx="6" fill="#ff8b66"/>
+ </g>
+</svg>
+<span><svg class="ico eye" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q10 -16 20 0 -10 16 -20 0Z"/><circle cx="12" cy="12" r="3"/></svg>Preview</span></button>
+    <div class="cardbody">
+     <div class="row spread"><h2><a href="qr-generator.html">QR generator</a></h2><span class="tag new">New</span></div>
+     <p>Create static QR codes with custom colours and logos. No expiry.</p>
+     <div class="actions row"><a class="btn solid" aria-label="Launch QR generator" href="qr-generator.html">Launch tool</a><a class="btn outline" href="qr-generator.html" download="QR-generator.html"><svg class="ico download" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5 -5 5 5 5 -5M3 15v4q0 2 2 2h14q2 0 2 -2v-4"/></svg>Download HTML</a></div>
+     <div class="row spread meta"><span>v1.0.0</span><button class="source"><svg class="ico code" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16"/></svg>Source code</button></div>
+    </div>
+   </article>
    <article data-id="resize-to-kb" data-cat="images" data-featured="true" data-release="2026-12-14" data-keywords="resize to kb mb under target kilobytes limit image 50kb 100kb 200kb 500kb 1mb 2mb 50 100 200 500 1 upload form reduce shrink file photo convert size jpg jpeg webp png compress smaller quality picture editor batch bulk resizer compressor converter">
     <button class="art" aria-label="Preview Resize to KB"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
  <!-- A tiny print press and a postcard -->
