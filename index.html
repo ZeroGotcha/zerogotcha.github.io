@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 :root{color-scheme:light;--paper:#f8f8f3;--ink:#171814;--sub:#53554e;--line:#ddded6;--card:#fff;--wash:#f2f3ed;--lime:#baff36;--focus:#5554ce;--bad:#a22226;--ok:#316217;--btn:#191a17;--btnText:#fff;--blue:#ced8ff;--pink:#ebdcff;--apricot:#ffe1bb}
 :root[data-theme=dark]{color-scheme:dark;--paper:#151613;--ink:#f6f7f0;--sub:#bcbeb4;--line:#3d4038;--card:#20221e;--wash:#2c2e28;--btn:#f8f9f4;--btnText:#181916;--focus:var(--lime);--bad:#ff9b92;--ok:var(--lime);--blue:#929fcd;--pink:#b2a0c9;--apricot:#cfa77c}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:22px}
+html{--bar-height:90px;scroll-behavior:smooth;scroll-padding-top:calc(var(--bar-height) + 22px)}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 DM,Arial,sans-serif;letter-spacing:-.017em;-webkit-font-smoothing:antialiased}
 button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit;min-width:0}
 button,a{color:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}
@@ -155,7 +155,10 @@ p{color:var(--sub)}
 .sr{position:absolute;clip-path:inset(100%);height:1px;width:1px;white-space:nowrap;overflow:hidden}
 .skip:focus-visible{position:fixed;clip-path:none;background:var(--card);padding:12px;top:12px;left:16px;width:auto;height:auto;z-index:7}
 /* ===== Brand bar and theme ===== */
-.bar{height:90px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+/* ===== Sticky navigation and anchor clearance ===== */
+header{position:sticky;top:0;z-index:6;background:var(--paper);transition:box-shadow .16s ease}
+header.scrolled{box-shadow:0 1px 0 var(--line)}
+.bar{height:var(--bar-height);display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{font-size:2.04rem;letter-spacing:-.082em;display:inline-flex;align-items:baseline;white-space:nowrap;line-height:1;position:relative;-webkit-text-stroke:.6px}
 .brand b{width:.205em;height:.205em;margin-left:.06em;display:inline-block;border-radius:50%;background:#a4ec18}
 [data-theme=dark] .brand b{background:var(--lime)}
@@ -178,7 +181,7 @@ p{color:var(--sub)}
 footer{margin-top:76px;border-top:1px solid var(--line)}
 footer>.row{gap:28px;min-height:110px;flex-wrap:wrap;padding:28px 0}
 footer .brand{font-size:1.45rem;margin-right:auto}
-@media(max-width:760px){.wrap{width:91%}.bar{height:72px;gap:8px}.brand{font-size:1.7rem}.row{gap:9px}.btn{padding:0 17px}.theme{width:38px}footer{margin-top:40px}footer>.row{gap:18px}}
+@media(max-width:760px){html{--bar-height:72px}.wrap{width:91%}.bar{gap:8px}.brand{font-size:1.7rem}.row{gap:9px}.btn{padding:0 17px}.theme{width:38px}footer{margin-top:40px}footer>.row{gap:18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 /* ===== Optional support ===== */
 .supportRow{margin:14px auto 4px;text-align:center}
@@ -308,6 +311,10 @@ dialog h2{font-size:1.78rem}
 }
 @media(max-width:430px){.categories button:not(:first-child) .ico{display:none}footer .brand{width:100%}.cardbody .actions .btn{padding:0 10px}.art span{font-size:0;gap:0;border-radius:50%;padding:9px}}
 @media(max-width:370px){.navrow .lime .ico,.categories .ico{display:none}.brand{font-size:1.45rem}.categories button{font-size:.83rem}.navrow{gap:3px}.cardbody .actions .btn{min-width:100%}.hero h1{font-size:12vw}}
+
+/* ===== Keep the menu usable on short screens ===== */
+@media(max-height:480px){html{--bar-height:60px}}
+@media(max-width:650px){nav.open{max-height:calc(100dvh - var(--bar-height) - 8px);overflow-y:auto;overscroll-behavior:contain}}
 
 /* ===== Guide links and compact navigation ===== */
 #faq p a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
@@ -464,13 +471,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <body id="top">
 <a href="#tools" class="skip sr">Skip to tools</a>
 <!-- ===== Navigation ===== -->
-<header class="bar wrap">
+<header>
+ <div class="bar wrap">
  <a href="#top" class="brand" aria-label="ZeroGotcha home">zerogotcha<b></b></a>
  <div class="row navrow">
   <nav aria-label="Main" class="row" id="nav"><a href="#tools">Tools</a><a href="#guides">Guides</a><button data-open="about">About</button><a href="#faq">FAQ</a></nav>
   <button class="round theme" aria-label="Switch theme"><svg class="ico moon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2a9 9 0 1 0 10.8 10.8Z"/></svg><svg class="ico sun" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5M5 19l1.5 -1.5M19 19l-1.5 -1.5"/></svg></button>
   <a class="btn lime" href="https://ko-fi.com/zerogotcha" target="_blank" rel="noopener noreferrer" title="Support ZeroGotcha on Ko-fi" aria-label="Support ZeroGotcha on Ko-fi"><svg class="ico heart" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21S2 15 2 8.6C2 3.5 8 1 12 6c4 -5 10 -2.5 10 2.6C22 15 12 21 12 21Z"/></svg>Support</a>
   <button id="menu" class="round" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="ico menu" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 17h18"/></svg></button>
+ </div>
  </div>
 </header>
 <main class="wrap">
@@ -841,6 +850,14 @@ all('button[data-cat]').forEach(button=>button.onclick=()=>{cat=button.dataset.c
 all('button[data-group]').forEach(button=>button.onclick=()=>{group=button.dataset.group;filter();$('#more').focus()});
 $('#reset').onclick=()=>{group=cat='all';query.value='';filter();query.focus()};
 
+// ===== Separate the pinned menu from content only after scrolling =====
+const header = $('header');
+function updateHeader() {
+  header.classList.toggle('scrolled',window.scrollY>0);
+}
+window.addEventListener('scroll',updateHeader,{passive:true});
+updateHeader();
+
 // ===== Navigation and keyboard shortcuts =====
 function closeMenus() {
   $('#options').hidden=true;
@@ -858,7 +875,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{
   if ($('dialog[open]')) return;
   if(e.key==='/' && !e.metaKey && !e.ctrlKey && document.activeElement!==query){e.preventDefault();query.focus()}
-  if(e.key==='Escape'){closeMenus();if(document.activeElement===query){query.value='';filter();query.blur()}}
+  if(e.key==='Escape'){if($('#nav').classList.contains('open'))$('#menu').focus();closeMenus();if(document.activeElement===query){query.value='';filter();query.blur()}}
 });
 
 // ===== About and sharing =====
