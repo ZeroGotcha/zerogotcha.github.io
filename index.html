@@ -1022,6 +1022,39 @@ $('#share').onclick=async()=>{
   }
 };
 
+// ===== Download a pristine copy of the tool, independent of any open preview =====
+for(const link of all('article a[download], #offline')){
+  link.addEventListener('click',async event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||location.protocol==='file:')return;
+    const url=new URL(link.href);
+    if(url.origin!==location.origin||!url.pathname.endsWith('.html'))return;
+    event.preventDefault();
+    if(link.hasAttribute('aria-busy'))return;
+    const label=link.lastChild,caption=label.textContent,name=link.download;
+    link.setAttribute('aria-busy','true');
+    label.textContent='Preparing…';
+    let objectURL;
+    try{
+      const response=await fetch(url.href,{mode:'same-origin'});
+      if(!response.ok)throw Error();
+      const page=await response.blob();
+      if(!page.size||!page.type.startsWith('text/html'))throw Error();
+      objectURL=URL.createObjectURL(page);
+    }catch{
+      // Retain the direct download when local object URLs are unavailable.
+    }finally{
+      label.textContent=caption;link.removeAttribute('aria-busy');
+    }
+    const copy=document.createElement('a');
+    copy.download=name;
+    copy.href=objectURL||url.href;
+    document.body.append(copy);
+    copy.click();
+    copy.remove();
+    if(objectURL)setTimeout(()=>URL.revokeObjectURL(objectURL),60000);
+  });
+}
+
 // ===== Live app demos and safe plain-text source viewer =====
 const viewer=$('#viewer'), content=$('#viewerbody');
 viewer.onclose=()=>content.replaceChildren();
