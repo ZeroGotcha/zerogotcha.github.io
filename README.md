@@ -2,8 +2,11 @@
 
 Good software. Zero gotchas.
 
-[ZeroGotcha](https://zerogotcha.com/) is a collection of free browser tools for QR codes, images, PDFs and filenames. Files are processed on your device. There are no ads, accounts or subscriptions.
+[ZeroGotcha](https://zerogotcha.com/) is a collection of free browser tools for audio, images, PDFs, QR codes and filenames. Files are processed on your device. There are no ads, accounts or subscriptions.
 
+- [Audio trimmer](https://zerogotcha.com/audio-trimmer.html) — Cut audio on a waveform, preview fades and download a WAV or MP3. Trim songs, podcasts and voice recordings in your browser. Free, offline and no uploads.
+- [PDF to JPG](https://zerogotcha.com/pdf-to-jpg.html) — Turn a PDF into JPG or PNG images. Pick pages or ranges, set the resolution and save an image or a ZIP. Free, private and available offline.
+- [Background remover](https://zerogotcha.com/background-remover.html) — Remove a plain background from a logo, product photo or illustration. Pick a colour, refine the edges with brushes and save a transparent PNG. No uploads.
 - [GIF compressor](https://zerogotcha.com/gif-compressor.html) — Compress animated GIFs to a file size limit. Compare the result, keep the frame count or dimensions, and download a verified copy. Free and offline.
 - [Redact image](https://zerogotcha.com/redact-image.html) — Cover names, faces, messages and private details with solid blocks. Copy or download a flattened PNG from a screenshot or photo in your browser. No uploads.
 - [Bulk rename](https://zerogotcha.com/bulk-rename.html) — Rename multiple files in your browser. Add numbers, change case, find and replace text, preview each new name and save the copies in one ZIP. No uploads.
