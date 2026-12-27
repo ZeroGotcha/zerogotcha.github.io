@@ -1,12 +1,13 @@
 # ZeroGotcha
 
-> Free browser tools for working with audio, images, PDFs, QR codes and filenames. Each tool is a self-contained HTML file you can save for offline use.
+> Free browser tools for working with audio, video, images, PDFs, QR codes and filenames. Each tool is a self-contained HTML file you can save for offline use.
 
 Files are processed on your device. No account, subscription or payment is required. The website has no advertising or analytics. Donations are optional.
 
 ## Tools
 
 - [ZeroGotcha](https://zerogotcha.com/): Tool directory, downloads and frequently asked questions.
+- [Video compressor](https://zerogotcha.com/video-compressor.html) — Shrink a video to a size limit and preview the MP4 or WebM before saving.
 - [Audio trimmer](https://zerogotcha.com/audio-trimmer.html) — Cut audio on a waveform, preview fades and download a WAV or MP3. Trim songs, podcasts and voice recordings in your browser. Free, offline and no uploads.
 - [PDF to JPG](https://zerogotcha.com/pdf-to-jpg.html) — Turn a PDF into JPG or PNG images. Pick pages or ranges, set the resolution and save an image or a ZIP. Free, private and available offline.
 - [Background remover](https://zerogotcha.com/background-remover.html) — Remove a plain background from a logo, product photo or illustration. Pick a colour, refine the edges with brushes and save a transparent PNG. No uploads.
