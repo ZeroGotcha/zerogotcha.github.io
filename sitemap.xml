@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zerogotcha.com/</loc></url>
+  <url><loc>https://zerogotcha.com/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://zerogotcha.com/pdf.html</loc></url>
   <url><loc>https://zerogotcha.com/pixel.html</loc></url>
   <url><loc>https://zerogotcha.com/clean.html</loc></url>
@@ -20,7 +20,10 @@
   <url><loc>https://zerogotcha.com/audio-trimmer.html</loc></url>
   <url><loc>https://zerogotcha.com/pdf-to-jpg.html</loc></url>
   <url><loc>https://zerogotcha.com/background-remover.html</loc></url>
-  <url><loc>https://zerogotcha.com/powerpoint-extractor.html</loc></url>
-  <url><loc>https://zerogotcha.com/pulse.html</loc></url>
-  <url><loc>https://zerogotcha.com/video-compressor.html</loc></url>
+  <url><loc>https://zerogotcha.com/powerpoint-extractor.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://zerogotcha.com/pulse.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://zerogotcha.com/video-compressor.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://zerogotcha.com/video-bitrate-calculator.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://zerogotcha.com/change-audio-speed-without-changing-pitch.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://zerogotcha.com/why-is-my-powerpoint-so-large.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

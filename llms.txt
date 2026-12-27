@@ -25,6 +25,12 @@ Files are processed on your device. No account, subscription or payment is requi
 
 ## Guides
 
+- [Find large files in PowerPoint](https://zerogotcha.com/why-is-my-powerpoint-so-large.html) — Find the largest pictures and videos in a PPTX, identify their slides and estimate the space you could save before replacing any media.
+
+- [Fit audio to a duration](https://zerogotcha.com/change-audio-speed-without-changing-pitch.html) — Fit a recording to an exact running time. Calculate the speed multiplier, preserve voice pitch and export an MP3 or WAV with Pulse.
+
+- [Calculate video bitrate from MB](https://zerogotcha.com/video-bitrate-calculator.html) — Calculate the video bitrate for a 5, 10 or 25 MB upload. Allow room for audio, compare settings and compress the clip locally in your browser.
+
 - [Merge PDF files](https://zerogotcha.com/merge-pdf.html): Combine several PDFs into one file for free. Reorder pages, insert a cover sheet and check the result in your browser without uploading your documents.
 - [Split or extract PDF pages](https://zerogotcha.com/split-pdf.html): Split a PDF by page ranges or extract selected pages. Try a worked example with a three-page sample and save the results in a ZIP, all on your device.
 - [Compress a PDF](https://zerogotcha.com/compress-pdf.html): Compare PDF compression at 150 and 96 dpi with real file sizes. See when to keep Standard for searchable text and how to shrink a scan in your browser.
