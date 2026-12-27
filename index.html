@@ -5,23 +5,23 @@
 <meta name="google-site-verification" content="427dcKyMv93E93rf7eBOzOUZaARwo3yX11_GVO2zlmc" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- ===== Public page identity and link previews ===== -->
-<title>ZeroGotcha – Free image, PDF, QR and file tools that work offline</title>
-<meta name="description" content="Resize photos, compress GIFs, redact screenshots, rename files, merge PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
+<title>ZeroGotcha – Free audio, image, PDF, QR and file tools that work offline</title>
+<meta name="description" content="Trim audio, resize photos, remove backgrounds, convert PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
 <link rel="canonical" href="https://zerogotcha.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:site_name" content="ZeroGotcha">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
 <meta property="og:url" content="https://zerogotcha.com/">
-<meta property="og:title" content="ZeroGotcha – Free image, PDF, QR and file tools that work offline">
-<meta property="og:description" content="Resize photos, compress GIFs, redact screenshots, rename files, merge PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
+<meta property="og:title" content="ZeroGotcha – Free audio, image, PDF, QR and file tools that work offline">
+<meta property="og:description" content="Trim audio, resize photos, remove backgrounds, convert PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
 <meta property="og:image" content="https://zerogotcha.com/share/index.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ZeroGotcha – Free image, PDF, QR and file tools that work offline">
-<meta name="twitter:description" content="Resize photos, compress GIFs, redact screenshots, rename files, merge PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
+<meta name="twitter:title" content="ZeroGotcha – Free audio, image, PDF, QR and file tools that work offline">
+<meta name="twitter:description" content="Trim audio, resize photos, remove backgrounds, convert PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.">
 <meta name="twitter:image" content="https://zerogotcha.com/share/index.png">
 <meta name="twitter:image:alt" content="ZeroGotcha. Good software. Zero gotchas.">
 <script type="application/ld+json">{
@@ -51,9 +51,9 @@
     {
       "@type": "CollectionPage",
       "@id": "https://zerogotcha.com/#page",
-      "name": "ZeroGotcha – Free image, PDF, QR and file tools that work offline",
+      "name": "ZeroGotcha – Free audio, image, PDF, QR and file tools that work offline",
       "url": "https://zerogotcha.com/",
-      "description": "Resize photos, compress GIFs, redact screenshots, rename files, merge PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.",
+      "description": "Trim audio, resize photos, remove backgrounds, convert PDFs and make QR codes. Free offline tools with no uploads, ads or sign-up.",
       "isPartOf": {
         "@id": "https://zerogotcha.com/#website"
       },
@@ -68,55 +68,73 @@
         "itemListElement": [
           {
             "@type": "ListItem",
+            "name": "Audio trimmer",
+            "url": "https://zerogotcha.com/audio-trimmer.html",
+            "position": 1
+          },
+          {
+            "@type": "ListItem",
+            "name": "PDF to JPG",
+            "url": "https://zerogotcha.com/pdf-to-jpg.html",
+            "position": 2
+          },
+          {
+            "@type": "ListItem",
+            "name": "Background remover",
+            "url": "https://zerogotcha.com/background-remover.html",
+            "position": 3
+          },
+          {
+            "@type": "ListItem",
             "name": "GIF compressor",
             "url": "https://zerogotcha.com/gif-compressor.html",
-            "position": 1
+            "position": 4
           },
           {
             "@type": "ListItem",
             "name": "Redact image",
             "url": "https://zerogotcha.com/redact-image.html",
-            "position": 2
+            "position": 5
           },
           {
             "@type": "ListItem",
             "name": "Bulk rename",
             "url": "https://zerogotcha.com/bulk-rename.html",
-            "position": 3
+            "position": 6
           },
           {
             "@type": "ListItem",
             "name": "HEIC to JPG",
             "url": "https://zerogotcha.com/heic-to-jpg.html",
-            "position": 4
+            "position": 7
           },
           {
             "@type": "ListItem",
             "name": "QR generator",
             "url": "https://zerogotcha.com/qr-generator.html",
-            "position": 5
+            "position": 8
           },
           {
             "@type": "ListItem",
             "name": "Resize to KB",
             "url": "https://zerogotcha.com/resize-to-kb.html",
-            "position": 6
+            "position": 9
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 10,
             "name": "Pixel",
             "url": "https://zerogotcha.com/pixel.html"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 11,
             "name": "Clean",
             "url": "https://zerogotcha.com/clean.html"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 12,
             "name": "PDF tools",
             "url": "https://zerogotcha.com/pdf.html"
           }
@@ -494,6 +512,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 @media(min-width:941px) and (max-width:1099px){.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:370px){.cardbody h2{font-size:1.55rem}}
+/* ===== Additional tools and wrapping category controls ===== */
+.categories,.filters.row,.cardbody .row.spread{flex-wrap:wrap}
+.categories{row-gap:8px}
+@media(max-width:1099px){.filters.row .finds{order:-1;flex:1 1 100%}.finds .searchbox{flex:1}}
+@media(max-width:650px){.categories{display:grid;grid-template-columns:repeat(3,1fr)}.categories .btn{padding:0 6px}.categories .ico{display:none}}
+.learnGrid{grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr))}
+[data-id=audio-trimmer] .art{background:#dfcdff}
+[data-id=pdf-to-jpg] .art{background:#ffcfaf}
+[data-id=background-remover] .art{background:#bbecdc}
 </style>
 </head>
 <body id="top">
@@ -585,11 +612,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  </section>
  <!-- ===== Filterable directory ===== -->
  <section id="tools" aria-label="Tools">
-  <h2 class="sr">Free image, PDF, QR and file tools</h2>
+  <h2 class="sr">Free audio, image, PDF, QR and file tools</h2>
   <div class="filters row spread">
    <div class="categories row" role="group" aria-label="Category">
     <button class="btn" data-cat="all" aria-pressed="true"><svg class="ico grid" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>All tools</button>
     <button class="btn" data-cat="images" aria-pressed="false"><svg class="ico image" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.4" cy="8.4" r="1.6"/><path d="M5 20l10 -10 6 6"/></svg>Images</button>
+    <button class="btn" data-cat="audio" aria-pressed="false"><svg class="ico" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10v4m5-9v14m5-17v20m5-15v10m4-7v4"/></svg>Audio</button>
     <button class="btn" data-cat="privacy" aria-pressed="false"><svg class="ico shield" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q7 5 4 5v7q0 6 8 10 8 -4 8 -10V5q-3 0 -8 -3Z"/><path d="m9 12 2 2 4 -4"/></svg>Privacy</button>
     <button class="btn" data-cat="files" aria-pressed="false"><svg class="ico folder" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18V6q0 -2 2 -2h6l3 3h7q2 0 2 2v9q0 2 -2 2H4q-2 0 -2 -2Z"/></svg>Files</button>
    </div>
@@ -605,6 +633,45 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </div>
   <div class="results row" hidden><span id="result" aria-live="polite"></span><button class="link" id="reset">Clear filters</button></div>
   <div class="cards">
+   <article data-id="audio-trimmer" data-cat="audio" data-release="2026-12-19" data-keywords="audio trimmer editor trim cut cutter shorten crop mp3 wav fade in out ringtone music voice">
+    <button class="art" aria-label="Preview Audio trimmer"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <g stroke="#191b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g transform="rotate(-6 150 80)"><rect x="60" y="42" width="188" height="91" rx="15" fill="#191b16"/><rect x="54" y="36" width="188" height="91" rx="15" fill="#fffef8"/><path d="M93 36h110v91H93z" fill="#baff36"/><path d="M68 78v8m10-18v28m28-25v21m11-31v43m11-52v58m11-43v29m11-35v43m11-52v56m11-40v25m11-34v41m10-25v12m23-19v29m11-20v10" stroke-width="6"/><rect x="83" y="25" width="19" height="22" rx="5" fill="#ff986b"/><rect x="194" y="116" width="19" height="22" rx="5" fill="#ff986b"/></g><path d="M256 57q0 12-11 13 11 0 11 13 0-13 11-13-11-1-11-13M41 90q0 9-8 10 8 1 8 10 0-9 9-10-9-1-9-10" fill="#191b16" stroke-width="2"/>
+ </g></svg>
+<span><svg class="ico eye" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q10 -16 20 0 -10 16 -20 0Z"/><circle cx="12" cy="12" r="3"/></svg>Preview</span></button>
+    <div class="cardbody">
+     <div class="row spread"><h2><a href="audio-trimmer.html">Audio trimmer</a></h2><span class="tag new">New</span></div>
+     <p>Trim audio on a waveform, add fades and save an MP3 or WAV.</p>
+     <div class="actions row"><a class="btn solid" aria-label="Launch Audio trimmer" href="audio-trimmer.html">Launch tool</a><a class="btn outline" href="audio-trimmer.html" download="audio-trimmer.html"><svg class="ico download" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5 -5 5 5 5 -5M3 15v4q0 2 2 2h14q2 0 2 -2v-4"/></svg>Download HTML</a></div>
+     <div class="row spread meta"><span>v1.0.0</span><button class="source"><svg class="ico code" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16"/></svg>Source code</button></div>
+    </div>
+   </article>
+   <article data-id="pdf-to-jpg" data-cat="files images" data-release="2026-12-19" data-keywords="pdf to jpg jpeg png image images convert into pages export photos zip extract range resolution dpi">
+    <button class="art" aria-label="Preview PDF to JPG"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <g stroke="#191b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g transform="rotate(-10 116 80)"><path d="M74 20h72l25 25v85H74z" fill="#fffef8"/><path d="M146 20v27h25M91 62h58M91 78h52M91 94h34" fill="none"/><rect x="60" y="32" width="60" height="31" rx="6" fill="#ff8067"/><text x="90" y="54" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" stroke="none" fill="#191b16">PDF</text></g><g transform="rotate(9 180 94)"><rect x="133" y="66" width="102" height="76" rx="8" fill="#191b16"/><rect x="128" y="61" width="102" height="76" rx="8" fill="#fffef8"/><path d="M139 72h80v52h-80z" fill="#afa4ff"/><circle cx="199" cy="87" r="6" fill="#fffef8"/><path d="M139 113l26-25 22 22 12-10 20 18v6h-80z" fill="#baff36"/></g><path d="M256 57q0 12-11 13 11 0 11 13 0-13 11-13-11-1-11-13M41 90q0 9-8 10 8 1 8 10 0-9 9-10-9-1-9-10" fill="#191b16" stroke-width="2"/>
+ </g></svg>
+<span><svg class="ico eye" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q10 -16 20 0 -10 16 -20 0Z"/><circle cx="12" cy="12" r="3"/></svg>Preview</span></button>
+    <div class="cardbody">
+     <div class="row spread"><h2><a href="pdf-to-jpg.html">PDF to JPG</a></h2><span class="tag new">New</span></div>
+     <p>Save PDF pages as JPG or PNG images, individually or in a ZIP.</p>
+     <div class="actions row"><a class="btn solid" aria-label="Launch PDF to JPG" href="pdf-to-jpg.html">Launch tool</a><a class="btn outline" href="pdf-to-jpg.html" download="pdf-to-jpg.html"><svg class="ico download" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5 -5 5 5 5 -5M3 15v4q0 2 2 2h14q2 0 2 -2v-4"/></svg>Download HTML</a></div>
+     <div class="row spread meta"><span>v1.0.0</span><button class="source"><svg class="ico code" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16"/></svg>Source code</button></div>
+    </div>
+   </article>
+   <article data-id="background-remover" data-cat="images" data-release="2026-12-19" data-keywords="background remover removal remove transparent png erase eraser logo white colour color cut out image brush">
+    <button class="art" aria-label="Preview Background remover"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <g stroke="#191b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <g transform="rotate(-8 145 80)"><rect x="70" y="27" width="152" height="112" rx="13" fill="#191b16"/><rect x="64" y="21" width="152" height="112" rx="13" fill="#fffef8"/><path d="M85 28v98m40-98v98m40-98v98m40-98v98" stroke="#dfdef1" stroke-width="18" stroke-dasharray="16 24"/><path d="M105 97l18-40 19 19 18-30 25 51z" fill="#baff36"/><circle cx="99" cy="50" r="9" fill="#fc9e70"/></g><g transform="rotate(38 207 89)"><rect x="190" y="44" width="38" height="91" rx="7" fill="#ffaecc"/><path d="M190 96h38v22h-38Z" fill="#ae9dfb"/></g><path d="M256 57q0 12-11 13 11 0 11 13 0-13 11-13-11-1-11-13M41 90q0 9-8 10 8 1 8 10 0-9 9-10-9-1-9-10" fill="#191b16" stroke-width="2"/>
+ </g></svg>
+<span><svg class="ico eye" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q10 -16 20 0 -10 16 -20 0Z"/><circle cx="12" cy="12" r="3"/></svg>Preview</span></button>
+    <div class="cardbody">
+     <div class="row spread"><h2><a href="background-remover.html">Background remover</a></h2><span class="tag new">New</span></div>
+     <p>Remove a plain background, refine the edges and save a transparent PNG.</p>
+     <div class="actions row"><a class="btn solid" aria-label="Launch Background remover" href="background-remover.html">Launch tool</a><a class="btn outline" href="background-remover.html" download="background-remover.html"><svg class="ico download" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5 -5 5 5 5 -5M3 15v4q0 2 2 2h14q2 0 2 -2v-4"/></svg>Download HTML</a></div>
+     <div class="row spread meta"><span>v1.0.0</span><button class="source"><svg class="ico code" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-5 5 5 5m10 -10 5 5 -5 5M14 4l-4 16"/></svg>Source code</button></div>
+    </div>
+   </article>
    <article data-id="gif-compressor" data-cat="images" data-release="2026-12-19" data-keywords="gif gifs gif89a animated animation compressor compress shrink optimise optimize reduce smaller file size target kb mb 250kb 500kb 1mb 2mb 5mb 10mb frames resize">
     <button class="art" aria-label="Preview GIF compressor"><svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
  <g stroke="#191b16" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
@@ -900,8 +967,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div class="learnGrid"><div><h3 style="--dot:var(--apricot)">PDF tools</h3><a class="learnLink" href="merge-pdf.html">Merge PDF files</a>
 <a class="learnLink" href="split-pdf.html">Split or extract PDF pages</a>
 <a class="learnLink" href="compress-pdf.html">Compress a PDF</a>
-<a class="learnLink" href="jpg-to-pdf.html">Convert JPG to PDF</a></div><div><h3 style="--dot:var(--blue)">Image tools</h3><a class="learnLink" href="bulk-image-resizer.html">Resize images in bulk</a>
-<a class="learnLink" href="compress-images.html">Compress images</a><a class="learnLink" href="gif-compressor.html#help">Compress an animated GIF</a></div><div><h3 style="--dot:var(--pink)">Privacy and files</h3><a class="learnLink" href="remove-exif-data.html">Remove EXIF and GPS data</a><a class="learnLink" href="redact-image.html#help">Redact a screenshot</a><a class="learnLink" href="bulk-rename.html#help">Rename files in bulk</a></div></div>
+<a class="learnLink" href="jpg-to-pdf.html">Convert JPG to PDF</a><a class="learnLink" href="pdf-to-jpg.html#help">Convert PDF to JPG or PNG</a></div><div><h3 style="--dot:var(--blue)">Image tools</h3><a class="learnLink" href="bulk-image-resizer.html">Resize images in bulk</a>
+<a class="learnLink" href="compress-images.html">Compress images</a><a class="learnLink" href="gif-compressor.html#help">Compress an animated GIF</a><a class="learnLink" href="background-remover.html#help">Remove a plain background</a></div><div><h3 style="--dot:var(--pink)">Privacy and files</h3><a class="learnLink" href="remove-exif-data.html">Remove EXIF and GPS data</a><a class="learnLink" href="redact-image.html#help">Redact a screenshot</a><a class="learnLink" href="bulk-rename.html#help">Rename files in bulk</a></div><div><h3 style="--dot:var(--lime)">Audio</h3><a class="learnLink" href="audio-trimmer.html#help">Trim and fade audio</a></div></div>
  </section>
  <!-- ===== Help ===== -->
  <section id="faq">
@@ -945,7 +1012,7 @@ const query = $('#q');
 let cat = 'all', group = 'all';
 // ===== Directory and release filters =====
 const releaseDates = [...new Set(cards.map(card=>card.dataset.release))].sort().reverse();
-const recent = card => card.dataset.release===releaseDates[0];
+const recent = card => releaseDates.slice(0,2).includes(card.dataset.release);
 for (const card of cards) {
   const tag=card.querySelector('.new');
   if (tag) tag.hidden=!recent(card) || Date.now()-Date.parse(card.dataset.release)>30*864e5;
@@ -956,9 +1023,10 @@ function filter() {
   for (const card of cards) {
     const d=card.dataset;
     const content=[d.id, d.keywords, d.cat, card.querySelector('p').textContent, 'free browser offline no upload'].join(' ').toLowerCase();
-    // All listed apps work offline. Only image-to-PDF conversion is available.
+    // All listed apps work offline. Route PDF export searches to the dedicated converter.
     const reversePDF = d.id==='pdf' && /\bpdfs?\s+(?:to|into|as|2)\s+(?:jpe?gs?|webp|pngs?|images?|photos?)\b/.test(search);
-    const matches = !reversePDF && search.split(/\s+/).every(part=>content.includes(part));
+    const toPDF = d.id==='pdf-to-jpg' && /\b(?:jpe?gs?|pngs?|images?|photos?)\s+(?:to|into|as|2)\s+pdfs?\b/.test(search);
+    const matches = !toPDF && !reversePDF && search.split(/\s+/).every(part=>content.includes(part));
     card.hidden = !matches || (cat!=='all' && !d.cat.split(' ').includes(cat)) ||
         (group==='featured' && !d.featured) || (group==='recent' && !recent(card));
     if (!card.hidden) count++;
@@ -967,7 +1035,7 @@ function filter() {
   all('button[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===group));
   $('#more').classList.toggle('active',group!=='all');
   $('.results').hidden = group==='all' && !search && cat==='all';
-  $('#result').textContent = (group==='featured'?'Featured · ':group==='recent'?'Latest release · ':'')+count+(count===1?' tool':' tools');
+  $('#result').textContent = (group==='featured'?'Featured · ':group==='recent'?'Recent releases · ':'')+count+(count===1?' tool':' tools');
   $('#empty').hidden=count!==0;
 }
 query.oninput=filter;
