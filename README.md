@@ -4,6 +4,7 @@ Good software. Zero gotchas.
 
 [ZeroGotcha](https://zerogotcha.com/) is a collection of free browser tools for audio, video, images, PDFs, QR codes and filenames. Files are processed on your device. There are no ads, accounts or subscriptions.
 
+- [PowerPoint extractor](https://zerogotcha.com/powerpoint-extractor.html) — Extract pictures, videos and audio from a PPTX and see which slides use them.
 - [Pulse](https://zerogotcha.com/pulse.html) — Mix multiple audio tracks, change speed, add fades and export MP3 or WAV.
 - [Video compressor](https://zerogotcha.com/video-compressor.html) — Shrink a video to a size limit and preview the MP4 or WebM before saving.
 - [Audio trimmer](https://zerogotcha.com/audio-trimmer.html) — Cut audio on a waveform, preview fades and download a WAV or MP3. Trim songs, podcasts and voice recordings in your browser. Free, offline and no uploads.
